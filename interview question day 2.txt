@@ -1,0 +1,134 @@
+1️⃣ What is the purpose of EDA?
+
+Answer:
+The purpose of Exploratory Data Analysis (EDA) is to understand the dataset before modeling.
+EDA helps identify:
+
+Data distribution
+
+Missing values
+
+Outliers
+
+Patterns and relationships
+
+Data quality issues
+
+It ensures the data is clean, meaningful, and suitable for machine learning.
+
+2️⃣ How do boxplots help in understanding a dataset?
+
+Answer:
+Boxplots help by:
+
+Showing the median, quartiles, and range
+
+Clearly identifying outliers
+
+Detecting skewness in data
+
+Comparing distributions across features
+
+They give a quick summary of data spread and anomalies.
+
+3️⃣ What is correlation and why is it useful?
+
+Answer:
+Correlation measures the strength and direction of relationship between two variables.
+
+Positive correlation → both increase together
+
+Negative correlation → one increases, other decreases
+
+Zero correlation → no relationship
+
+It is useful for:
+
+Feature selection
+
+Identifying redundant variables
+
+Improving model performance
+
+4️⃣ How do you detect skewness in data?
+
+Answer:
+Skewness can be detected by:
+
+Histograms
+
+Boxplots
+
+Skewness value
+
+Types:
+
+Right-skewed → long tail on right
+
+Left-skewed → long tail on left
+
+Skewed data may require log, square root, or scaling transformations.
+
+5️⃣ What is multicollinearity?
+
+Answer:
+Multicollinearity occurs when independent features are highly correlated with each other.
+
+Problems it causes:
+
+Unstable model coefficients
+
+Reduced interpretability
+
+Poor model generalization
+
+It can be detected using:
+
+Correlation matrix
+
+Variance Inflation Factor (VIF)
+
+6️⃣ What tools do you use for EDA?
+
+Answer:
+Common EDA tools:
+
+Python
+
+Pandas → data handling
+
+NumPy → numerical operations
+
+Matplotlib & Seaborn → visualization
+
+Jupyter Notebook for interactive analysis
+
+Excel (basic analysis)
+
+7️⃣ Can you explain a time when EDA helped you find a problem?
+
+Answer (Fresher-friendly):
+Yes. During EDA, I found:
+
+Missing values in important columns
+
+Extreme outliers using boxplots
+
+Highly correlated features through a correlation matrix
+
+After handling these issues, the model accuracy improved, showing that EDA helped fix data quality problems before modeling.
+
+8️⃣ What is the role of visualization in Machine Learning?
+
+Answer:
+Visualization helps to:
+
+Understand data distributions
+
+Detect outliers and anomalies
+
+Identify feature relationships
+
+Communicate insights clearly
+
+Good visualization leads to better feature engineering and better ML models.
